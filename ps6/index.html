@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>PS 6</title>
+    <style>
+        #navbar {
+            background-color: skyblue;
+            display: flex;
+            justify-content: space-evenly;
+            border: 2px solid black;
+            border-radius: 2px;
+            margin-bottom: 10px;
+        }
+
+        #outer {
+            height: 300px;
+            width: 300px;
+            background-color: blue;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #inner {
+            height: 150px;
+            width: 150px;
+            background-color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="navbar">
+        <a>Home</a>
+        <a>Services</a>
+        <a>Contact Us</a>
+        <a>My Account</a>
+    </div>
+
+    <div id="outer">
+        <div id="inner">
+
+        </div>
+    </div>
+    <p><b>Q: </b>Which has higher priority: align-items or align-self?</p>
+    <p>
+        <b>A.</b>align-self is apllied to induvidual flex child, so it overrides the parent align-itesm. 
+        So align-self has more priority than align-items
+    </p>
+</body>
+
+</html>
